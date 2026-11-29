@@ -1,0 +1,203 @@
+---
+import Base from '../layouts/Base.astro';
+import CTA from '../components/CTA.astro';
+
+const appUrl = 'https://elkazhelaniy.app';
+const appStoreUrl = 'https://apps.apple.com/app/id6821668211';
+const androidApkUrl = 'https://elkazhelaniy.app/downloads/WishTree-157.apk';
+const videoEmbedUrl = 'https://kinescope.io/embed/iaNv6Pnr8wDyXST2Jk7LAN?playsinline=1';
+
+const steps = [
+  {
+    title: 'Шаг первый: ёлка достижений',
+    image: '/images/elka/tree_achievements.webp',
+    alt: 'Ёлка, украшенная достижениями уходящего года',
+    paragraphs: [
+      'Когда мы вспоминаем год, память охотнее подсовывает то, что не получилось. Сделанное быстро становится привычным фоном, и мы перестаём его замечать. Поэтому начать стоит с достижений.',
+      'Запишите то, что вам удалось, и повесьте на ёлку игрушку. Это не обязательно что-то большое: наладили сон, съездили к морю, научились чему-то новому, стали чаще ужинать всей семьёй. Глядя на такую ёлку, вы видите, сколько всего уже получилось в этом году. А заодно замечаете, чего не хватает и что, возможно, забылось.',
+    ],
+  },
+  {
+    title: 'Шаг второй: ёлка желаний',
+    image: '/images/elka/tree_wishes.webp',
+    alt: 'Ёлка с желаниями на следующий год',
+    paragraphs: [
+      'Из того, чего не хватило, естественно вырастают желания на следующий год. Сделайте новую ёлку и повесьте на неё то, чего ждёте от нового года: к чему стремитесь и чему будете рады.',
+      'Совет психолога: загадывая желание, спросите себя, зачем оно вам и что за ним стоит. Желание, связанное с тем, что для вас по-настоящему важно, держится дольше, чем привычное «надо бы».',
+    ],
+  },
+  {
+    title: 'Через год',
+    image: '/images/elka/fulfilled.webp',
+    alt: 'Карточка желания с отметкой «Сбылось»',
+    paragraphs: [
+      'Ёлка никуда не денется. Через год вы откроете её и посмотрите, как всё сложилось. На игрушке можно поставить галочку: это сбылось, это выполнено. И тогда следующие итоги года начнутся не с пустого листа, а с вашей прошлогодней ёлки.',
+    ],
+  },
+];
+
+const videoSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: 'Ёлка желаний: рассказывает Ирина Дербичева',
+  description: 'Как подвести итоги года и загадать желания на следующий с помощью приложения «Ёлка желаний».',
+  thumbnailUrl: 'https://psyholog-irina.ru/images/elka/og.jpg',
+  embedUrl: videoEmbedUrl,
+  uploadDate: '2026-11-29T12:00:00+03:00',
+  duration: 'PT51S',
+  inLanguage: 'ru',
+};
+---
+
+<Base
+  title="Как подвести итоги года тепло и бережно: «Ёлка желаний» | Ирина Дербичева"
+  description="Как подвести итоги года тепло, без списков в заметках? Нарядите «Ёлку желаний»: соберите достижения уходящего года и загадайте важное на следующий."
+  ogImage="/images/elka/og.jpg"
+>
+  <script type="application/ld+json" set:html={JSON.stringify(videoSchema)} />
+
+  <!-- Hero with Irina's vertical video -->
+  <section class="relative overflow-hidden">
+    <div class="absolute top-10 -right-32 w-96 h-96 bg-sage-200/30 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-20 left-0 w-80 h-80 bg-warm-200/20 rounded-full blur-3xl"></div>
+
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+      <nav class="text-sm text-warm-400 mb-8">
+        <a href="/" class="hover:text-sage-600 transition-colors">Главная</a>
+        <span class="mx-2">/</span>
+        <span class="text-warm-600">Ёлка желаний</span>
+      </nav>
+
+      <div class="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_300px] gap-10 md:gap-14 items-center">
+        <div>
+          <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl font-medium text-sage-900 leading-tight mb-6 text-balance">
+            Ёлка желаний: как тепло подвести итоги года
+          </h1>
+          <div class="space-y-4 text-lg text-warm-600 leading-relaxed text-pretty">
+            <p>
+              В конце года многие подводят итоги. Обычно по старинке: список в заметках, а то и просто
+              мысль «опять ничего не успела».
+            </p>
+            <p>
+              Мы с мужем решили добавить в это немного сказки и придумали «Ёлку желаний». Идея и взгляд
+              психолога мои, а код написал он. Получилось лёгкое, совсем несерьёзное, но очень тёплое приложение.
+            </p>
+          </div>
+          <a
+            href={appUrl}
+            target="_blank"
+            rel="noopener"
+            class="mt-8 inline-flex items-center justify-center gap-2.5 bg-sage-600 text-white px-7 py-4 rounded-full font-medium hover:bg-sage-700 hover:shadow-glow active:scale-[0.98] transition-all duration-300"
+          >
+            Нарядить свою ёлку
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+          </a>
+        </div>
+
+        <!-- Kinescope loads only after a click, like the interview on the home page. -->
+        <div id="elka-video" class="relative mx-auto w-full max-w-[300px] rounded-[1.75rem] overflow-hidden bg-sage-900 shadow-elevated" style="aspect-ratio: 9 / 16; background: url(/images/elka/video_poster.webp) center / cover;">
+          <button
+            type="button"
+            data-src={`${videoEmbedUrl}&autoplay=1`}
+            aria-label="Смотреть: Ирина рассказывает про «Ёлку желаний»"
+            class="group absolute inset-0 w-full h-full flex items-center justify-center bg-black/10 transition-colors duration-300 hover:bg-black/20"
+          >
+            <span class="w-16 h-16 rounded-full bg-white/90 text-sage-700 shadow-lg flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
+              <svg class="w-7 h-7 ml-1" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
+            </span>
+          </button>
+        </div>
+        <script is:inline>
+          (function () {
+            var stage = document.getElementById('elka-video');
+            var button = stage.querySelector('button');
+            button.addEventListener('click', function () {
+              var iframe = document.createElement('iframe');
+              iframe.className = 'absolute inset-0 w-full h-full border-0';
+              iframe.title = 'Ирина рассказывает про «Ёлку желаний»';
+              iframe.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media';
+              iframe.allowFullscreen = true;
+              iframe.src = button.dataset.src;
+              stage.replaceChildren(iframe);
+            });
+          })();
+        </script>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+      <h2 class="font-display text-2xl sm:text-3xl text-sage-800 mb-8">Как это устроено</h2>
+      <div class="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_auto] gap-10 items-center">
+        <div class="space-y-5 text-warm-600 leading-relaxed max-w-2xl">
+          <p>
+            Вы выбираете ёлочку по душе, включаете музыку и начинаете наряжать её шариками и игрушками.
+            Шарик можно взять из предложенных, а можно придумать свой: описать словами, и приложение
+            нарисует игрушку специально для вас.
+          </p>
+          <p>
+            Каждый шарик хранит ваше желание, цель на будущий год или достижение уходящего. Вешаете шарик
+            за шариком, игрушку за игрушкой, и ёлка наполняется важными смыслами, сокровенными мечтами
+            и греющими душу воспоминаниями.
+          </p>
+        </div>
+        <div class="flex gap-4 justify-center">
+          <img src="/images/elka/choose_tree.webp" alt="Выбор ёлки в приложении" width="540" height="960" loading="lazy" class="w-36 sm:w-44 rounded-2xl shadow-lg" />
+          <img src="/images/elka/own_ornament.webp" alt="Описание своей игрушки словами" width="540" height="960" loading="lazy" class="w-36 sm:w-44 rounded-2xl shadow-lg mt-8" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  {steps.map((step, index) => (
+    <section class:list={[index % 2 ? 'bg-white' : '']}>
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+        <div class:list={['grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_auto] gap-10 items-center', index % 2 ? 'md:[&>img]:order-first' : '']}>
+          <div>
+            <h2 class="font-display text-2xl sm:text-3xl text-sage-800 mb-6">{step.title}</h2>
+            <div class="space-y-5 text-warm-600 leading-relaxed max-w-2xl">
+              {step.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+            </div>
+          </div>
+          <img src={step.image} alt={step.alt} width="540" height="960" loading="lazy" class="w-48 sm:w-56 mx-auto rounded-2xl shadow-lg" />
+        </div>
+      </div>
+    </section>
+  ))}
+
+  <!-- Where to get it -->
+  <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+    <div class="rounded-3xl bg-sage-50 border border-sage-100/60 p-8 sm:p-12 text-center">
+      <h2 class="font-display text-2xl sm:text-3xl text-sage-800 mb-4">Как попробовать</h2>
+      <p class="text-warm-600 leading-relaxed max-w-xl mx-auto mb-8">
+        Приложение работает прямо в браузере на телефоне и компьютере, есть в App Store, а для Android
+        его можно скачать с сайта. Своей ёлкой легко поделиться с близкими или в соцсетях.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-3 justify-center">
+        <a href={appUrl} target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-sage-600 text-white px-6 py-3.5 rounded-full font-medium hover:bg-sage-700 transition-colors">
+          Открыть в браузере
+        </a>
+        <a href={appStoreUrl} target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full font-medium text-sage-800 border border-sage-300 bg-white hover:bg-sage-50 transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.59 1.1 8.75.73 1.05 1.6 2.24 2.73 2.2 1.1-.05 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.32-3.5zM14.2 6.14c.6-.74 1.01-1.75.9-2.77-.87.04-1.93.58-2.56 1.31-.56.65-1.05 1.69-.92 2.68.97.08 1.97-.49 2.58-1.22z" /></svg>
+          App Store
+        </a>
+        <a href={androidApkUrl} class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full font-medium text-sage-800 border border-sage-300 bg-white hover:bg-sage-50 transition-colors">
+          <svg class="w-5 h-5 text-[#3db05a]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 00-.66-.38l-1.87 3.23A11.4 11.4 0 0012 8.1c-1.77 0-3.43.38-4.91 1.05L5.22 5.92a.38.38 0 00-.66.38L6.4 9.48A10.8 10.8 0 001 18h22a10.8 10.8 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z" /></svg>
+          Android (APK)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+    <CTA
+      title="Если итоги года даются тяжело"
+      subtitle="Бывает, что подводить итоги грустно или тревожно: год выдался трудным, случились потери, а желания не складываются. Это нормально, и с этим не обязательно оставаться наедине. Если хочется разобраться, приходите на консультацию."
+    />
+    <p class="text-center font-display text-2xl text-sage-700 mt-12">С наступающим Новым годом!</p>
+  </section>
+</Base>
